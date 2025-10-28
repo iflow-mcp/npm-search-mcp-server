@@ -1,5 +1,5 @@
 {
-  "name": "npm-search-mcp-server",
+  "name": "@iflow-mcp/npm-search-mcp-server",
   "version": "0.1.1",
   "description": "MCP server for searching npm",
   "license": "MIT",
